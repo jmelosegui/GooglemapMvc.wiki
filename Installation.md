@@ -18,9 +18,3 @@ and at the end of that page add the following
 }
 ```
 Now hit F5 and you should see the map rendering on the page
-
-
-### Change Google API & Google Analytic Key
-
-1. `_GoogleAnalytics.cshtml //contains the GA key`
-2. Unsure where the googlemaps v3 API key is set // someone please update
